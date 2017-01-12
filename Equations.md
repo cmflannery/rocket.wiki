@@ -1,1 +1,1 @@
-## Overview of Equations.py
+## Overview of equations.py
